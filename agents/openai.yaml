@@ -1,0 +1,6 @@
+interface:
+  display_name: "软件开发总调度"
+  short_description: "把一个想法按 8 阶段流水线做成能用的产品，每阶段派专家+验收门+更新记忆"
+  default_prompt: "使用 $potatoOrchestratorSkill 帮我规划并执行这个项目的完整开发流程。"
+policy:
+  allow_implicit_invocation: true
